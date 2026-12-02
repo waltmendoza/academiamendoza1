@@ -1,0 +1,16 @@
+{
+  "name": "tarea-di-academia-triunfadores",
+  "version": "1.0.0",
+  "description": "Tarea DI preparada para desplegar en Railway con MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0"
+  }
+}
